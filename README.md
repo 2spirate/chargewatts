@@ -4,6 +4,10 @@ Une petite app de barre des menus pour macOS : clique sur la batterie et vois à
 
 *A tiny native macOS menu bar app showing live charging power, consumption and battery health. The interface is in French.*
 
+https://github.com/user-attachments/assets/1ae26243-0546-47b4-87d6-890168d0b188
+
+*Voix de synthèse. Les apps montrées et leurs chiffres sont fictifs.*
+
 ## Ce qu'elle affiche
 
 - la puissance de charge de la batterie, en direct ;
